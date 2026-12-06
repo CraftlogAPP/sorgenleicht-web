@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Daten löschen – Sorgenleicht</title>
+<meta name="description" content="So löschen Sie Ihre Daten aus der App Sorgenleicht – auf dem Gerät und beim Abo-Dienst." />
+<meta name="theme-color" content="#0C1210" />
+<meta name="color-scheme" content="dark" />
+<link rel="canonical" href="https://sorgenleicht.dexware.app/daten-loeschen.html" />
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Daten löschen – Sorgenleicht" />
+<meta property="og:description" content="So löschen Sie Ihre Daten aus der App Sorgenleicht – auf dem Gerät und beim Abo-Dienst." />
+<meta property="og:url" content="https://sorgenleicht.dexware.app/daten-loeschen.html" />
+<meta property="og:image" content="https://sorgenleicht.dexware.app/assets/og.png" />
+<meta property="og:locale" content="de_DE" />
+<link rel="preload" href="/assets/inter-latin-var.woff2" as="font" type="font/woff2" crossorigin />
+<style>
+@font-face { font-family: 'Inter'; src: url('/assets/inter-latin-var.woff2') format('woff2'); font-weight: 100 900; font-display: swap; }
+:root { --bg:#0C1210; --card:#141C18; --hoch:#1A241F; --rand:#25312B; --text:#E7EEEA; --muted:#9BA9A2; --gruen:#5FD3A4; --gruen-soft:#123828; --bern:#F2AE5A; --bern-soft:#3A250C; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html { -webkit-text-size-adjust:100%; }
+body { background:var(--bg); color:var(--text); font-family:'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; font-size:17px; line-height:1.6; -webkit-font-smoothing:antialiased; }
+a { color:var(--gruen); }
+::selection { background:var(--gruen); color:#07100C; }
+.wrap { max-width:1080px; margin:0 auto; padding:0 24px; }
+.schmal { max-width:760px; }
+header.kopf { display:flex; align-items:center; justify-content:space-between; padding:22px 0; }
+.marke { display:flex; align-items:center; gap:12px; color:var(--text); text-decoration:none; font-weight:800; font-size:19px; letter-spacing:-.2px; }
+.marke img { width:38px; height:38px; border-radius:10px; box-shadow:0 0 0 1px rgba(255,255,255,.12); }
+.kopf nav a { color:var(--muted); text-decoration:none; font-size:15px; margin-left:22px; }
+.kopf nav a:hover { color:var(--text); }
+@media (max-width:640px){ .kopf nav { display:none; } }
+.hero { display:grid; grid-template-columns:1.15fr .85fr; gap:48px; align-items:center; padding:36px 0 64px; }
+@media (max-width:860px){ .hero { grid-template-columns:1fr; gap:36px; padding-top:12px; } }
+.pille { display:inline-block; background:var(--gruen-soft); color:var(--gruen); font-weight:700; font-size:14px; padding:6px 12px; border-radius:999px; margin-bottom:18px; }
+h1 { font-size:46px; line-height:1.12; letter-spacing:-1.2px; font-weight:850; text-wrap:balance; }
+@media (max-width:520px){ h1 { font-size:34px; letter-spacing:-.8px; } }
+.lead { color:var(--muted); font-size:19px; margin:18px 0 26px; text-wrap:pretty; max-width:560px; }
+.knoepfe { display:flex; flex-wrap:wrap; gap:12px; align-items:center; }
+.knopf { display:inline-flex; align-items:center; gap:10px; background:var(--gruen); color:#07100C; font-weight:800; text-decoration:none; padding:14px 22px; border-radius:14px; font-size:17px; }
+.knopf.zweit { background:transparent; color:var(--text); box-shadow:inset 0 0 0 1px var(--rand); }
+.knopf.aus { background:var(--hoch); color:var(--muted); cursor:default; }
+.vertrauen { display:flex; flex-wrap:wrap; gap:8px 18px; margin-top:22px; color:var(--muted); font-size:15px; }
+.vertrauen span::before { content:'✓'; color:var(--gruen); font-weight:800; margin-right:7px; }
+.telefon { justify-self:center; width:300px; max-width:82vw; aspect-ratio:9/19.5; border-radius:40px; padding:10px; background:#05090A; box-shadow:0 0 0 1px #2A3530, 0 30px 80px rgba(0,0,0,.55), 0 0 120px rgba(95,211,164,.10); }
+.telefon img { width:100%; height:100%; object-fit:cover; object-position:top; border-radius:31px; display:block; background:var(--card); }
+section { padding:56px 0; }
+h2 { font-size:32px; line-height:1.2; letter-spacing:-.6px; font-weight:800; text-wrap:balance; margin-bottom:10px; }
+.unter { color:var(--muted); font-size:18px; max-width:640px; margin-bottom:30px; text-wrap:pretty; }
+.raster { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+@media (max-width:900px){ .raster { grid-template-columns:repeat(2,1fr); } }
+@media (max-width:600px){ .raster { grid-template-columns:1fr; } }
+.karte { background:var(--card); border:1px solid var(--rand); border-radius:18px; padding:22px; }
+.karte .sym { width:44px; height:44px; border-radius:12px; background:var(--gruen-soft); color:var(--gruen); display:flex; align-items:center; justify-content:center; font-size:22px; margin-bottom:14px; }
+.karte h3 { font-size:18px; font-weight:750; margin-bottom:6px; }
+.karte p { color:var(--muted); font-size:16px; }
+.pro-mark { display:inline-block; font-size:12px; font-weight:800; color:var(--bern); background:var(--bern-soft); border-radius:6px; padding:2px 7px; margin-left:6px; vertical-align:2px; }
+.bilder { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; }
+@media (max-width:760px){ .bilder { grid-template-columns:1fr; justify-items:center; } }
+.bilder figure { text-align:center; }
+.bilder .telefon { width:250px; }
+.bilder figcaption { color:var(--muted); font-size:15px; margin-top:14px; }
+table.geld { width:100%; border-collapse:collapse; background:var(--card); border:1px solid var(--rand); border-radius:18px; overflow:hidden; font-size:16px; }
+table.geld th, table.geld td { padding:13px 16px; text-align:right; border-bottom:1px solid var(--rand); }
+table.geld th:first-child, table.geld td:first-child { text-align:left; }
+table.geld thead th { color:var(--muted); font-weight:700; font-size:14px; background:var(--hoch); }
+table.geld tr:last-child td { border-bottom:0; }
+.tab-wrap { overflow-x:auto; }
+.klein { color:var(--muted); font-size:14px; margin-top:12px; }
+.schritte { counter-reset:s; display:grid; grid-template-columns:repeat(3,1fr); gap:16px; }
+@media (max-width:760px){ .schritte { grid-template-columns:1fr; } }
+.schritte .karte::before { counter-increment:s; content:counter(s); display:flex; align-items:center; justify-content:center; width:34px; height:34px; border-radius:50%; background:var(--gruen); color:#07100C; font-weight:850; margin-bottom:12px; }
+.preise { display:grid; grid-template-columns:1fr 1fr; gap:16px; max-width:860px; }
+@media (max-width:700px){ .preise { grid-template-columns:1fr; } }
+.preis { background:var(--card); border:1px solid var(--rand); border-radius:20px; padding:26px; }
+.preis.pro { border-color:var(--gruen); box-shadow:0 0 0 1px var(--gruen) inset; }
+.preis h3 { font-size:20px; font-weight:800; }
+.betrag { font-size:34px; font-weight:850; letter-spacing:-.8px; margin:10px 0 2px; }
+.betrag small { font-size:16px; color:var(--muted); font-weight:600; letter-spacing:0; }
+.preis ul { list-style:none; margin-top:16px; }
+.preis li { padding:7px 0 7px 28px; position:relative; font-size:16px; }
+.preis li::before { content:'✓'; position:absolute; left:2px; color:var(--gruen); font-weight:800; }
+.faq details { background:var(--card); border:1px solid var(--rand); border-radius:14px; padding:16px 20px; margin-bottom:10px; max-width:860px; }
+.faq summary { cursor:pointer; font-weight:700; font-size:17px; list-style:none; }
+.faq summary::-webkit-details-marker { display:none; }
+.faq summary::after { content:'+'; float:right; color:var(--gruen); font-weight:800; }
+.faq details[open] summary::after { content:'–'; }
+.faq details p { color:var(--muted); margin-top:10px; font-size:16px; }
+.hinweis { background:var(--card); border:1px solid var(--rand); border-left:4px solid var(--bern); border-radius:14px; padding:18px 20px; color:var(--muted); font-size:15px; max-width:860px; }
+footer { border-top:1px solid var(--rand); margin-top:40px; padding:30px 0 50px; color:var(--muted); font-size:15px; }
+footer .reihe { display:flex; flex-wrap:wrap; gap:10px 22px; align-items:center; justify-content:space-between; }
+footer nav a { color:var(--muted); margin-right:18px; text-decoration:none; }
+footer nav a:hover { color:var(--text); }
+/* Rechtsseiten */
+.recht h1 { font-size:34px; margin:12px 0 6px; }
+@media (max-width:520px){ .recht h1 { font-size:27px; } }
+.recht h2 { font-size:20px; margin:30px 0 8px; letter-spacing:-.2px; }
+.recht h3 { font-size:17px; margin:18px 0 6px; }
+.recht p, .recht li { font-size:16px; margin-bottom:8px; }
+.recht ul { margin:6px 0 10px 22px; }
+.recht .stand { color:var(--muted); font-size:14px; margin-bottom:10px; }
+.recht .kasten { background:var(--card); border:1px solid var(--rand); border-radius:14px; padding:16px 18px; margin:16px 0; }
+.zurueck { display:inline-block; margin-top:34px; }
+</style>
+</head>
+<body>
+<div class="wrap schmal recht">
+<header class="kopf">
+  <a class="marke" href="/"><img src="/assets/icon-96.png" alt="" width="38" height="38" />Sorgenleicht</a>
+  
+</header>
+
+<main>
+<h1>Daten löschen</h1>
+<p class="stand">Stand: Dezember 2026 · App „Sorgenleicht – Pflegegrad-Hilfe“ von Alexander Pfalz (Dexware)</p>
+
+<h2>1. Ihre Angaben in der App</h2>
+<p>Sorgenleicht hat kein Nutzerkonto. Personen, Einschätzungen, Pflegetagebuch, Fristen, Ausgaben und Belegfotos liegen ausschließlich auf Ihrem Handy – wir haben darauf keinen Zugriff.</p>
+<ol>
+  <li>App öffnen und unten <strong>„Mehr“</strong> antippen.</li>
+  <li><strong>„Alle Daten löschen“</strong> wählen und bestätigen.</li>
+</ol>
+<p>Alternativ die App deinstallieren. In beiden Fällen sind die Daten sofort und endgültig vom Gerät entfernt. Bei uns wird nichts davon aufbewahrt.</p>
+
+<h2>2. Abo-Daten beim Dienst RevenueCat</h2>
+<p>Nur wenn Sie Sorgenleicht Pro testen oder kaufen, verarbeitet RevenueCat eine zufällige Kennung der App-Installation und den Kaufverlauf (Produkt, Zeitpunkt, Status, Store-Transaktionsnummer) – ohne Namen, ohne E-Mail-Adresse und ohne Gesundheitsangaben.</p>
+<p>Löschung beantragen: E-Mail an <a href="mailto:support@dexware.app?subject=Daten%20l%C3%B6schen%20Sorgenleicht">support@dexware.app</a> mit dem Betreff „Daten löschen Sorgenleicht“ und der Bestellnummer aus Ihrer Google-Play-Kaufbestätigung (beginnt mit „GPA.“). Ohne Bestellnummer können wir den Eintrag nicht zuordnen. Wir löschen innerhalb von 30 Tagen und bestätigen per E-Mail.</p>
+<p>Aufbewahrt werden nur Angaben, die wir aus steuerrechtlichen Gründen behalten müssen (Buchhaltungsunterlagen, bis zu 7 Jahre). Sie enthalten keine Gesundheitsangaben.</p>
+
+<h2>3. Abo kündigen</h2>
+<p>Das Löschen von Daten kündigt kein Abo. Kündigen Sie Sorgenleicht Pro in Google Play unter Profil → Zahlungen und Abos → Abos.</p>
+<p>Mehr dazu in der <a href="/datenschutz.html">Datenschutzerklärung</a>.</p>
+<a class="zurueck" href="/">← Zurück zur Startseite</a>
+</main>
+<footer>
+  <div class="reihe">
+    <nav><a href="/impressum.html">Impressum</a><a href="/datenschutz.html">Datenschutz</a><a href="/agb.html">Nutzungsbedingungen</a><a href="mailto:support@dexware.app">Kontakt</a></nav>
+    <span>© 2026 Sorgenleicht</span>
+  </div>
+</footer>
+</div>
+</body>
+</html>
