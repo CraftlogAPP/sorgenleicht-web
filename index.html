@@ -109,6 +109,13 @@ footer nav a:hover { color:var(--text); }
 .recht .stand { color:var(--muted); font-size:14px; margin-bottom:10px; }
 .recht .kasten { background:var(--card); border:1px solid var(--rand); border-radius:14px; padding:16px 18px; margin:16px 0; }
 .zurueck { display:inline-block; margin-top:34px; }
+table.geld th, table.geld td { white-space:nowrap; }
+table.geld th:first-child, table.geld td:first-child { white-space:normal; min-width:168px; }
+.reform { background:var(--card); border:1px solid var(--rand); border-radius:20px; padding:24px 26px; margin-top:26px; }
+.reform h3 { font-size:20px; font-weight:800; margin-bottom:12px; }
+.reform ul { list-style:none; }
+.reform li { padding:7px 0 7px 22px; position:relative; font-size:16px; }
+.reform li::before { content:''; position:absolute; left:2px; top:17px; width:7px; height:7px; border-radius:50%; background:var(--gruen); }
 </style>
 </head>
 <body>
@@ -125,6 +132,7 @@ footer nav a:hover { color:var(--text); }
     <h1>Pflegegrad beantragen – ohne Papierchaos und verpasste Fristen.</h1>
     <p class="lead">Sorgenleicht hilft Ihnen, den Pflegegrad vorab einzuschätzen, die Begutachtung gut vorzubereiten und Geld zu nutzen, das Ihnen zusteht – Schritt für Schritt, in verständlicher Sprache.</p>
     <div class="knoepfe"><span class="knopf aus">Bald bei Google Play</span><a class="knopf zweit" href="#funktionen">Was die App kann</a></div>
+    
     <div class="vertrauen"><span>Ohne Konto</span><span>Daten nur auf Ihrem Handy</span><span>Keine Werbung</span></div>
   </div>
   <div class="telefon"><img src="/assets/shots/heute.png" alt="Sorgenleicht: Startseite mit dem nächsten Schritt" loading="eager" /></div>
@@ -136,10 +144,10 @@ footer nav a:hover { color:var(--text); }
   <div class="raster">
     <div class="karte"><div class="kb"><img src="/assets/shots/karte-check.webp" alt="Pflegegrad-Check: 61,25 von 100 Punkten, wahrscheinlich Pflegegrad 3" width="696" height="458" loading="lazy" decoding="async" /></div><div class="sym" aria-hidden="true">🧭</div><h3>Pflegegrad-Check</h3><p>Dieselben 64 Fragen in 6 Bereichen wie bei der Begutachtung. Sie sehen die Punkte je Bereich und welcher Pflegegrad wahrscheinlich ist.</p></div>
     <div class="karte"><div class="kb"><img src="/assets/shots/karte-tagebuch.webp" alt="Pflegetagebuch: Medizin, Anziehen und Waschen mit Uhrzeit und Minuten" width="696" height="458" loading="lazy" decoding="async" /></div><div class="sym" aria-hidden="true">📓</div><h3>Pflegetagebuch</h3><p>In Sekunden eintragen: Wobei wurde geholfen, wie oft, wie lange? Die Auswertung zeigt den echten Aufwand – genau das, was der Gutachter wissen will.</p></div>
-    <div class="karte"><div class="kb"><img src="/assets/shots/karte-fristen.webp" alt="Frist der Pflegekasse: Entscheidung bis 18.12.2026" width="696" height="458" loading="lazy" decoding="async" /></div><div class="sym" aria-hidden="true">⏳</div><h3>Fristen im Blick</h3><p>Die Pflegekasse hat 25 Arbeitstage Zeit. Ist sie zu spät, muss sie in der Regel 70 € je angefangener Woche zahlen – nicht, wenn sie die Verzögerung nicht zu vertreten hat. Sorgenleicht rechnet mit und erinnert Sie.</p></div>
+    <div class="karte"><div class="kb"><img src="/assets/shots/karte-fristen.webp" alt="Frist der Pflegekasse: Entscheidung bis 18.12.2026" width="696" height="458" loading="lazy" decoding="async" /></div><div class="sym" aria-hidden="true">⏳</div><h3>Fristen im Blick</h3><p>Begutachtung, Bescheid, Widerspruch, Beratungsbesuch: Sorgenleicht rechnet mit und erinnert Sie. Gut zu wissen: Vom 1. Januar bis 30. April 2027 ist die 25-Tage-Frist der Pflegekasse ausgesetzt, außer es ist besonders dringend.</p></div>
     <div class="karte"><div class="sym" aria-hidden="true">📄</div><h3>Mappe für den Gutachter<span class="pro-mark">PRO</span></h3><p>Einschätzung und Tagebuch der letzten Wochen als übersichtliches PDF – zum Ausdrucken oder Mitgeben beim Termin.</p></div>
     <div class="karte"><div class="sym" aria-hidden="true">✍️</div><h3>Widerspruch-Hilfe<span class="pro-mark">PRO</span></h3><p>Bescheid zu niedrig? Vergleichen Sie das Gutachten Punkt für Punkt mit Ihrer Einschätzung. Dazu eine Vorlage zum Ausfüllen – mit Frist.</p></div>
-    <div class="karte"><div class="sym" aria-hidden="true">💶</div><h3>Geld-Wächter<span class="pro-mark">PRO</span></h3><p>131 € Entlastungsbetrag jeden Monat. Was nicht genutzt wird, verfällt am 30. Juni des Folgejahres. Sorgenleicht zeigt, was noch offen ist – mit Belegfotos.</p></div>
+    <div class="karte"><div class="sym" aria-hidden="true">💶</div><h3>Geld-Wächter<span class="pro-mark">PRO</span></h3><p>Ab 2027 gibt es bis zu 393 € Entlastungsbetrag je Vierteljahr (ab Pflegegrad 2). Was übrig bleibt, verfällt am Ende des Vierteljahres. Sorgenleicht zeigt, was noch offen ist – mit Belegfotos.</p></div>
   </div>
 </section>
 
@@ -155,20 +163,31 @@ footer nav a:hover { color:var(--text); }
 
 <section>
   <h2>Was Ihnen zusteht</h2>
-  <p class="unter">Monatliche Leistungen der Pflegeversicherung bei Pflege zu Hause (seit 01.01.2025).</p>
+  <p class="unter">Leistungen der Pflegeversicherung bei Pflege zu Hause ab 1. Januar 2027.</p>
   <div class="tab-wrap">
   <table class="geld">
     <thead><tr><th>Leistung</th><th>PG 1</th><th>PG 2</th><th>PG 3</th><th>PG 4</th><th>PG 5</th></tr></thead>
     <tbody>
-      <tr><td>Pflegegeld (Pflege durch Angehörige)</td><td>–</td><td>347 €</td><td>599 €</td><td>800 €</td><td>990 €</td></tr>
-      <tr><td>Pflegesachleistung (Pflegedienst)</td><td>–</td><td>796 €</td><td>1.497 €</td><td>1.859 €</td><td>2.299 €</td></tr>
-      <tr><td>Entlastungsbetrag</td><td>131 €</td><td>131 €</td><td>131 €</td><td>131 €</td><td>131 €</td></tr>
-      <tr><td>Pflegehilfsmittel zum Verbrauch</td><td>42 €</td><td>42 €</td><td>42 €</td><td>42 €</td><td>42 €</td></tr>
+      <tr><td>Pflegegeld je Monat (Pflege durch Angehörige)</td><td>–</td><td>347 €</td><td>599 €</td><td>800 €</td><td>990 €</td></tr>
+      <tr><td>Pflegesachleistung je Monat (Pflegedienst)</td><td>–</td><td>796 €</td><td>1.497 €</td><td>1.859 €</td><td>2.299 €</td></tr>
+      <tr><td>Entlastungsbetrag je Vierteljahr</td><td>–</td><td>393 €</td><td>393 €</td><td>393 €</td><td>393 €</td></tr>
+      <tr><td>Kurzzeit- und Verhinderungspflege je Jahr</td><td>–</td><td>3.539 €</td><td>3.539 €</td><td>3.539 €</td><td>3.539 €</td></tr>
     </tbody>
   </table>
   </div>
-  <p class="klein">Grundlage: §§ 36, 37, 40, 45b SGB XI. Dazu kommen u. a. 3.539 € im Jahr für Verhinderungs- und Kurzzeitpflege (ab PG 2) und bis zu 4.180 € je Umbau der Wohnung.</p>
-  <p class="klein"><strong>Pflegereform:</strong> Der Bundestag entscheidet im Dezember 2026 über eine Neuordnung ab 01.01.2027. Beträge, Schwellen und die 25-Tage-Frist gelten für 2026 und können sich ab Januar ändern.</p>
+  <p class="klein">Grundlage: §§ 36, 37, 39, 45b SGB XI. Für Verhinderungspflege sind von den 3.539 € höchstens 1.100 € (PG 2), 1.650 € (PG 3), 2.375 € (PG 4) oder 3.000 € (PG 5) nutzbar. Dazu kommen bis zu 4.180 € je Umbau der Wohnung (§ 40).</p>
+  <div class="reform">
+    <h3>Was sich ab 1. Januar 2027 ändert</h3>
+    <ul>
+      <li><strong>Höhere Punktgrenzen:</strong> Pflegegrad 1 ab 15, Pflegegrad 2 ab 30, Pflegegrad 3 ab 50 Punkten. Pflegegrad 4 und 5 bleiben bei 70 und 90.</li>
+      <li><strong>Der Tag des Antrags zählt:</strong> Für Anträge aus dem Jahr 2026 gelten noch die alten Grenzen.</li>
+      <li><strong>Wer schon einen Pflegegrad hat,</strong> verliert ihn nicht allein wegen der neuen Grenzen.</li>
+      <li><strong>Entlastungsbetrag:</strong> 393 € je Vierteljahr statt bisher 131 € im Monat, und nur noch ab Pflegegrad 2. Wer Ende 2026 schon Pflegegrad 1 hat, bekommt ihn weiter bis 30. Juni 2028. Reste aus 2026 sind noch bis 30. Juni 2027 nutzbar.</li>
+      <li><strong>Bescheid der Pflegekasse:</strong> Die Frist von 25 Arbeitstagen und die 70 € je Woche bei Verspätung sind vom 1. Januar bis 30. April 2027 ausgesetzt, außer es ist besonders dringend.</li>
+      <li><strong>Pflegehilfsmittel zum Verbrauch</strong> (bisher 42 € im Monat) gibt es nur noch bis zum 25. Geburtstag.</li>
+    </ul>
+    <p class="klein">Quelle: <a href="https://www.bundesrat.de/SharedDocs/drucksachen/2026/0701-0800/727-26.pdf?__blob=publicationFile&amp;v=1" target="_blank" rel="noopener">Pflegeneuordnungsgesetz, Bundesrats-Drucksache 727/26</a>. Der Bundestag hat es am 11. Dezember 2026 beschlossen, am 18. Dezember 2026 hat es den Bundesrat passiert. Bis 31. Dezember 2026 gelten die bisherigen Regeln.</p>
+  </div>
 </section>
 
 <section>
@@ -221,7 +240,7 @@ footer nav a:hover { color:var(--text); }
   <details><summary>Gibt es Sorgenleicht auch fürs iPhone?</summary><p>Zum Start gibt es Sorgenleicht für Android-Handys bei Google Play. Eine iPhone-Version ist geplant.</p></details>
 </section>
 
-<div class="hinweis">Sorgenleicht ist eine Hilfe zur Orientierung und Vorbereitung. Die App ersetzt keine Rechts- oder Pflegeberatung und ist kein Medizinprodukt. Alle Beträge ohne Gewähr, Stand 06.12.2026.</div>
+<div class="hinweis">Sorgenleicht ist eine Hilfe zur Orientierung und Vorbereitung. Die App ersetzt keine Rechts- oder Pflegeberatung und ist kein Medizinprodukt. Alle Beträge ohne Gewähr, Stand 22.12.2026.</div>
 </main>
 <footer>
   <div class="reihe">
